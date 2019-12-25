@@ -1,0 +1,43 @@
+:toc:
+
+The purpose of this document is to serve as a quick reference for writing documentation in VS Code with my specific setup, including settings and extensions.
+
+== AsciiDoc Admonitions
+
+NOTE: note
+
+TIP: tip
+
+IMPORTANT: important
+
+WARNING: warning
+
+CAUTION: caution
+
+== Better Comments
+
+NOTE: See source for comment styles.
+
+// no style
+// ! warning
+// ? query
+// TODO: todo
+
+== VS Code Shortcuts
+
+.Multi-Editing
+|===
+| shortcut | effect
+
+| `ALT+SHIFT+i`
+| add one cursor per selected line
+
+| `CTRL+<-`, `CTRL+->`
+| snap cursors to beginnings/ends of lines
+
+| `CTRL+ALT+↑`, `CTRL+ALT+↓`
+| expand new cursors up/down
+
+| `ALT+↑`, `ALT+↓`
+| shift selected lines up/down
+|===
