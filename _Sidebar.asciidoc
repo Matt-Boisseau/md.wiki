@@ -3,4 +3,4 @@
 * Homebrew RPGs
 ** Spaceship Guys
 *** Playbooks
-**** link:Ace.asciidoc[Ace]
+**** link:Homebrew&#32;RPGs/Spaceship&#32;Guys/Playbooks/Ace.asciidoc[Ace]
