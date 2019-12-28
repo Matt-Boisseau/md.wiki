@@ -1,2 +1,6 @@
 * link:Home[Home]
 * link:workflow&#32;notes[Workflow Notes]
+* Homebrew RPGs
+** Spaceship Guys
+*** Playbooks
+**** link:Ace.asciidoc[Ace]
