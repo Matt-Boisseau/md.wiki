@@ -1,6 +1,6 @@
 ☑ Make a Maneuver::
 
-When the ship takes a hit, make a rough landing, or goes really fast, roll +Deft.
+When you're in the pilot's seat and need to dodge incoming damage, make a rough landing, or go really fast, roll +Deft.
 
 +
 
